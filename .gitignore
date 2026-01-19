@@ -1,0 +1,16 @@
+# Data (rigenerabili)
+data/
+*.csv
+*.json
+*.html
+*.png
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.Python
+
+# Windows
+Thumbs.db
+.DS_Store

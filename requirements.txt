@@ -1,0 +1,7 @@
+pandas
+numpy
+yfinance
+plotly
+scipy
+requests
+beautifulsoup4
